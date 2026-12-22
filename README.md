@@ -4,6 +4,8 @@ Self-hosted web app that turns a short, dropdown-based brief into platform-ready
 
 More about the tool: <https://hmsk.life/tools/content-studio/>
 
+[![Content Studio: screenshot](https://hmsk.life/assets/images/tools/content-studio.png)](https://hmsk.life/tools/content-studio/)
+
 ## Features
 
 - **Brief to finished draft.** Pick brand, platform (Instagram, TikTok, LinkedIn, YouTube, Facebook, X), post type, goal, pillar, hook type, tone, language (English / German) and number of variants. A detailed strategist prompt returns structured output: strategy, hook, script or voice-over, on-screen text, shot list, caption, hashtags, CTA and a self-review.
